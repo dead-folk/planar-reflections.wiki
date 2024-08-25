@@ -1,7 +1,7 @@
 #### BACK > [Home](https://github.com/dead-folk/planar-reflections/wiki)
 ---
 
-## Welcome to kMirrors!
+## Welcome to Planar Reclections!
 
 This page explains how the functionality behind Planar Reflections works.
 

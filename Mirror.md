@@ -1,7 +1,7 @@
-#### BACK > [Scripting API](https://github.com/Kink3d/kMirrors/wiki/Scripting-API)
+#### BACK > [Scripting API](https://github.com/dead-folk/planar-reflections/wiki/Scripting-API)
 ---
 
-Mirror instance **Component**. See [Getting started](https://github.com/planar-reflections/wiki/Getting-Started) for more information.
+Mirror instance **Component**. See [Getting started](https://github.com/dead-folk/planar-reflections/wiki/Getting-Started) for more information.
 
 ## Public Properties
 

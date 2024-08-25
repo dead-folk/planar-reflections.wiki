@@ -12,7 +12,7 @@ Currently recursive reflections are not supported. Any reflector surfaces reflec
 ## Features
 - Automatic camera creation and management.
 - Generation of reflection and oblique matrices.
-- Easy access to reflection textures via [kShading](https://github.com/Kink3d/kShading).
+- Easy access to reflection textures via [Advanced Shading](https://github.com/dead-folk/advanced-shading).
 
 ## Contents
 - [Getting started](https://github.com/dead-folk/planar-reflections/wiki/Getting-started)
